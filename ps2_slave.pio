@@ -1,0 +1,76 @@
+; SPDX-License-Identifier: GPL-3.0-or-later
+; Copyright (C) 2026 friedeas
+; PS2 controller slave for RP2040/RP2350 PIO.
+; GP16 DATA, GP17 CMD, GP18 ATT, GP19 CLK, GP20 ACK.
+;
+; Bus behavior:
+; - DATA and ACK are open-drain: PINDIRS=1 drives the preloaded LOW level;
+;   PINDIRS=0 releases the line (Hi-Z). Neither line is actively driven HIGH.
+; - CMD is sampled on the rising CLK edge; DATA is changed after falling CLK.
+; - TX FIFO word: bits 0..7 = response byte (LSB first), bit 8 = ACK flag.
+; - RX FIFO word: received CMD byte is in bits 31..24 (right-shifted IN).
+;
+; ACK starts after about 2.88 us at 150 MHz, then remains LOW for
+; about 2.45 us at 150 MHz. Both timings scale with clk_sys.
+; Both timings scale with clk_sys. The delayed start avoids an ACK pulse
+; immediately on the final SCK edge, which some PSX/PS2 hosts ignore.
+
+.program ps2_spi_slave
+.side_set 1 pindirs
+
+.wrap_target
+wait_att_low:
+    set pindirs, 0              side 0 ; release DATA
+    wait 0 pin 1                side 0 ; wait for ATT (GP18) LOW
+
+byte_loop:
+    pull block                  side 0 ; response byte + ACK flag
+    set x, 7                    side 0 ; 8 data bits
+
+bit_loop:
+    jmp pin abort_transfer      side 0 ; ATT HIGH ends the transfer
+
+    ; PS2 clock: CLK idles HIGH. DATA is set after the falling edge,
+    ; CMD is sampled after the following rising edge.
+    wait 1 pin 2                side 0 ; CLK HIGH
+    wait 0 pin 2                side 0 ; falling edge
+
+    out y, 1                    side 0 ; next DATA bit (LSB first)
+    jmp !y drive_low            side 0
+    set pindirs, 0              side 0 ; bit 1: Hi-Z
+    jmp sample_cmd              side 0
+
+drive_low:
+    set pindirs, 1              side 0 ; bit 0: drive LOW
+
+sample_cmd:
+    wait 1 pin 2                side 0 ; rising edge
+    in pins, 1                  side 0 ; read CMD (GP17)
+    jmp x-- bit_loop            side 0
+
+    push noblock                side 0 ; hand the received CMD byte to the CPU
+    out y, 1                    side 0 ; TX bit 8 = ACK flag
+    jmp !y no_ack               side 0
+
+    ; Do not output ACK immediately after the last CLK edge.
+    ; Delay: 16 + 13*(16+16) = 432 PIO cycles (~2.88 us at 150 MHz).
+    set x, 12                   side 0 [15]
+ack_delay:
+    nop                         side 0 [15]
+    jmp x-- ack_delay           side 0 [15]
+
+    ; ACK LOW: 16 + 11*(16+16) = 368 PIO cycles (~2.45 us at 150 MHz).
+    ; side 1 sets ACK PINDIR=1; the ACK output value stays LOW.
+    set x, 10                   side 1 [15]
+ack_hold:
+    nop                         side 1 [15]
+    jmp x-- ack_hold            side 1 [15]
+    nop                         side 0              ; release ACK (Hi-Z)
+
+no_ack:
+    jmp byte_loop               side 0
+
+abort_transfer:
+    set pindirs, 0              side 0 ; release DATA
+    jmp wait_att_low            side 0
+.wrap

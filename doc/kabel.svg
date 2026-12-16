@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 960" width="1500" height="960" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f2f2"/><stop offset="0.5" stop-color="#b9bcc2"/><stop offset="1" stop-color="#8e9198"/></linearGradient>
+<linearGradient id="metalh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f7f7"/><stop offset="0.5" stop-color="#c3c6cc"/><stop offset="1" stop-color="#8a8d94"/></linearGradient>
+<radialGradient id="knob" cx="0.4" cy="0.35" r="0.8"><stop offset="0" stop-color="#6b6f78"/><stop offset="1" stop-color="#23262d"/></radialGradient>
+</defs>
+<rect width="1500" height="960" fill="#fff"/>
+<text x="40" y="44" font-size="26" fill="#111" text-anchor="start" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >Dual-Mode Guitar: the two connection cables</text>
+<text x="40" y="68" font-size="14" fill="#555" text-anchor="start" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Both cables use the same 6-pin XLR plug on the guitar side</text>
+<rect x="30" y="90" width="1440" height="370" rx="10" fill="#fafafa" stroke="#cfcfcf" stroke-width="1.2" />
+<text x="50" y="120" font-size="18" fill="#111" text-anchor="start" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >USB cable</text>
+<text x="50" y="140" font-size="12" fill="#555" text-anchor="start" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >XLR plug to USB-A. The jumper from pin 5 to the shell tells the Pico that it is in USB mode.</text>
+<rect x="560" y="150" width="420" height="285" rx="16" fill="#e4e4e4" stroke="#aaa" stroke-width="1.2" />
+<text x="770" y="427" font-size="11" fill="#777" text-anchor="middle" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Cable (4 wires)</text>
+<rect x="98" y="228" width="104" height="104" rx="52" fill="url(#metal)" stroke="#555" stroke-width="1.5"/><circle cx="150" cy="280" r="40" fill="#222" stroke="#111" stroke-width="2"/><circle cx="150" cy="280" r="32" fill="#2f2f2f" stroke="#999" stroke-width="2"/><rect x="145" y="236" width="10" height="8" fill="#bbb"/><circle cx="162.34349029814194" cy="263.0106431181261" r="4" fill="#d4af37"/><circle cx="169.97218684219823" cy="286.4893568818739" r="4" fill="#d4af37"/><circle cx="150.0" cy="301.0" r="4" fill="#d4af37"/><circle cx="130.02781315780177" cy="286.4893568818739" r="4" fill="#d4af37"/><circle cx="137.65650970185806" cy="263.0106431181261" r="4" fill="#d4af37"/><circle cx="150" cy="280" r="4" fill="#d4af37"/>
+<text x="150" y="356" font-size="12" fill="#222" text-anchor="middle" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >XLR plug, 6-pin</text>
+<text x="150" y="372" font-size="11" fill="#555" text-anchor="middle" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Shell = GND</text>
+<text x="150" y="386" font-size="10" fill="#777" text-anchor="middle" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >(pin layout schematic)</text>
+<rect x="1310" y="240" width="120" height="60" rx="4" fill="url(#metalh)" stroke="#555" stroke-width="1.5" />
+<rect x="1318" y="256" width="104" height="22" rx="2" fill="#222" stroke="#000" stroke-width="1.2" />
+<rect x="1330" y="262" width="16" height="8" rx="1" fill="#d4af37" stroke="#7a5c00" stroke-width="0.8" />
+<rect x="1354" y="262" width="16" height="8" rx="1" fill="#d4af37" stroke="#7a5c00" stroke-width="0.8" />
+<rect x="1378" y="262" width="16" height="8" rx="1" fill="#d4af37" stroke="#7a5c00" stroke-width="0.8" />
+<rect x="1402" y="262" width="16" height="8" rx="1" fill="#d4af37" stroke="#7a5c00" stroke-width="0.8" />
+<rect x="1310" y="300" width="120" height="40" rx="8" fill="#2b2f38" stroke="#000" stroke-width="1.5" />
+<text x="1370" y="370" font-size="12" fill="#222" text-anchor="middle" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >USB-A plug (to host)</text>
+<text x="1370" y="386" font-size="10" fill="#777" text-anchor="middle" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Contacts 1-4 from the left</text>
+<circle cx="330" cy="170" r="5" fill="#ccc" stroke="#7a5c00" stroke-width="1"/>
+<text x="318" y="174" font-size="12" fill="#999" text-anchor="end" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >1  not connected</text>
+<circle cx="330" cy="205" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="318" y="209" font-size="12" fill="#222" text-anchor="end" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >2  VBUS +5 V</text>
+<circle cx="330" cy="240" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="318" y="244" font-size="12" fill="#222" text-anchor="end" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >3  D+</text>
+<circle cx="330" cy="275" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="318" y="279" font-size="12" fill="#222" text-anchor="end" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >4  D-</text>
+<circle cx="330" cy="310" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="318" y="314" font-size="12" fill="#222" text-anchor="end" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >5  ATT</text>
+<circle cx="330" cy="345" r="5" fill="#ccc" stroke="#7a5c00" stroke-width="1"/>
+<text x="318" y="349" font-size="12" fill="#999" text-anchor="end" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >6  not connected</text>
+<circle cx="330" cy="415" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="318" y="419" font-size="12" fill="#222" text-anchor="end" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Shell (GND)</text>
+<circle cx="1130" cy="205" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="1142" y="209" font-size="12" fill="#222" text-anchor="start" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >1  VBUS +5 V</text>
+<circle cx="1130" cy="245" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="1142" y="249" font-size="12" fill="#222" text-anchor="start" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >2  D-</text>
+<circle cx="1130" cy="285" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="1142" y="289" font-size="12" fill="#222" text-anchor="start" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >3  D+</text>
+<circle cx="1130" cy="325" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="1142" y="329" font-size="12" fill="#222" text-anchor="start" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >4  GND</text>
+<path d="M330,205 L1130,205" fill="none" stroke="#ffffff" stroke-width="6.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,205 L1130,205" fill="none" stroke="#c0392b" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,240 L700,240 L760,285 L1130,285" fill="none" stroke="#ffffff" stroke-width="6.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,240 L700,240 L760,285 L1130,285" fill="none" stroke="#00a37a" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,275 L700,275 L760,245 L1130,245" fill="none" stroke="#ffffff" stroke-width="6.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,275 L700,275 L760,245 L1130,245" fill="none" stroke="#5bc0eb" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,415 L1130,415 L1130,325" fill="none" stroke="#ffffff" stroke-width="6.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,415 L1130,415 L1130,325" fill="none" stroke="#111111" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,310 L366,310 L366,415" fill="none" stroke="#ffffff" stroke-width="6.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,310 L366,310 L366,415" fill="none" stroke="#7d3c98" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<circle cx="366" cy="415" r="4" fill="#111" stroke="#111" stroke-width="1"/>
+<text x="376" y="365" font-size="11" fill="#7d3c98" text-anchor="start" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >Jumper pin 5 to shell</text>
+<text x="376" y="379" font-size="11" fill="#7d3c98" text-anchor="start" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >= ATT tied to GND</text>
+<rect x="30" y="480" width="1440" height="460" rx="10" fill="#fafafa" stroke="#cfcfcf" stroke-width="1.2" />
+<text x="50" y="510" font-size="18" fill="#111" text-anchor="start" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >PlayStation 2 cable</text>
+<text x="50" y="530" font-size="12" fill="#555" text-anchor="start" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >XLR plug to PlayStation 2 controller plug. Pin 2 carries the 3.3 V supplied by the console.</text>
+<rect x="560" y="545" width="420" height="310" rx="16" fill="#e4e4e4" stroke="#aaa" stroke-width="1.2" />
+<text x="770" y="847" font-size="11" fill="#777" text-anchor="middle" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Cable (7 wires)</text>
+<rect x="98" y="628" width="104" height="104" rx="52" fill="url(#metal)" stroke="#555" stroke-width="1.5"/><circle cx="150" cy="680" r="40" fill="#222" stroke="#111" stroke-width="2"/><circle cx="150" cy="680" r="32" fill="#2f2f2f" stroke="#999" stroke-width="2"/><rect x="145" y="636" width="10" height="8" fill="#bbb"/><circle cx="162.34349029814194" cy="663.0106431181262" r="4" fill="#d4af37"/><circle cx="169.97218684219823" cy="686.4893568818738" r="4" fill="#d4af37"/><circle cx="150.0" cy="701.0" r="4" fill="#d4af37"/><circle cx="130.02781315780177" cy="686.4893568818738" r="4" fill="#d4af37"/><circle cx="137.65650970185806" cy="663.0106431181262" r="4" fill="#d4af37"/><circle cx="150" cy="680" r="4" fill="#d4af37"/>
+<text x="150" y="756" font-size="12" fill="#222" text-anchor="middle" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >XLR plug, 6-pin</text>
+<text x="150" y="772" font-size="11" fill="#555" text-anchor="middle" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Shell = GND</text>
+<text x="150" y="786" font-size="10" fill="#777" text-anchor="middle" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >(pin layout schematic)</text>
+<rect x="1295" y="650" width="150" height="60" rx="10" fill="#1c1c1c" stroke="#000" stroke-width="1.8" />
+<rect x="1310" y="668" width="8" height="16" rx="1" fill="#d4af37" stroke="#7a5c00" stroke-width="0.8" />
+<text x="1314" y="702" font-size="9" fill="#ddd" text-anchor="middle" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >1</text>
+<rect x="1322" y="668" width="8" height="16" rx="1" fill="#d4af37" stroke="#7a5c00" stroke-width="0.8" />
+<text x="1326" y="702" font-size="9" fill="#ddd" text-anchor="middle" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >2</text>
+<rect x="1334" y="668" width="8" height="16" rx="1" fill="#d4af37" stroke="#7a5c00" stroke-width="0.8" />
+<text x="1338" y="702" font-size="9" fill="#ddd" text-anchor="middle" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >3</text>
+<rect x="1352" y="668" width="8" height="16" rx="1" fill="#d4af37" stroke="#7a5c00" stroke-width="0.8" />
+<text x="1356" y="702" font-size="9" fill="#ddd" text-anchor="middle" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >4</text>
+<rect x="1364" y="668" width="8" height="16" rx="1" fill="#d4af37" stroke="#7a5c00" stroke-width="0.8" />
+<text x="1368" y="702" font-size="9" fill="#ddd" text-anchor="middle" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >5</text>
+<rect x="1376" y="668" width="8" height="16" rx="1" fill="#d4af37" stroke="#7a5c00" stroke-width="0.8" />
+<text x="1380" y="702" font-size="9" fill="#ddd" text-anchor="middle" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >6</text>
+<rect x="1394" y="668" width="8" height="16" rx="1" fill="#d4af37" stroke="#7a5c00" stroke-width="0.8" />
+<text x="1398" y="702" font-size="9" fill="#ddd" text-anchor="middle" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >7</text>
+<rect x="1406" y="668" width="8" height="16" rx="1" fill="#d4af37" stroke="#7a5c00" stroke-width="0.8" />
+<text x="1410" y="702" font-size="9" fill="#ddd" text-anchor="middle" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >8</text>
+<rect x="1418" y="668" width="8" height="16" rx="1" fill="#d4af37" stroke="#7a5c00" stroke-width="0.8" />
+<text x="1422" y="702" font-size="9" fill="#ddd" text-anchor="middle" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >9</text>
+<rect x="1295" y="710" width="150" height="36" rx="8" fill="#2b2f38" stroke="#000" stroke-width="1.5" />
+<text x="1370" y="776" font-size="12" fill="#222" text-anchor="middle" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >PlayStation 2 controller plug</text>
+<text x="1370" y="792" font-size="10" fill="#777" text-anchor="middle" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Contacts 1-9, front view</text>
+<path d="M330,570 L1130,570" fill="none" stroke="#ffffff" stroke-width="6.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,570 L1130,570" fill="none" stroke="#e67e22" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,610 L1130,610" fill="none" stroke="#ffffff" stroke-width="6.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,610 L1130,610" fill="none" stroke="#c0392b" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,650 L1130,650" fill="none" stroke="#ffffff" stroke-width="6.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,650 L1130,650" fill="none" stroke="#8c564b" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,690 L1130,690" fill="none" stroke="#ffffff" stroke-width="6.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,690 L1130,690" fill="none" stroke="#17a2b8" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,730 L1130,730" fill="none" stroke="#ffffff" stroke-width="6.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,730 L1130,730" fill="none" stroke="#7d3c98" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,770 L1130,770" fill="none" stroke="#ffffff" stroke-width="6.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,770 L1130,770" fill="none" stroke="#808000" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,830 L1130,830" fill="none" stroke="#ffffff" stroke-width="6.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,830 L1130,830" fill="none" stroke="#111111" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="330" cy="570" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="318" y="574" font-size="12" fill="#222" text-anchor="end" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >1  ACK</text>
+<circle cx="330" cy="610" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="318" y="614" font-size="12" fill="#222" text-anchor="end" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >2  3.3 V</text>
+<circle cx="330" cy="650" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="318" y="654" font-size="12" fill="#222" text-anchor="end" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >3  DATA</text>
+<circle cx="330" cy="690" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="318" y="694" font-size="12" fill="#222" text-anchor="end" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >4  CMD</text>
+<circle cx="330" cy="730" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="318" y="734" font-size="12" fill="#222" text-anchor="end" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >5  ATT</text>
+<circle cx="330" cy="770" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="318" y="774" font-size="12" fill="#222" text-anchor="end" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >6  CLK</text>
+<circle cx="330" cy="830" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="318" y="834" font-size="12" fill="#222" text-anchor="end" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Shell (GND)</text>
+<circle cx="1130" cy="570" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="1142" y="574" font-size="12" fill="#222" text-anchor="start" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >9  ACK</text>
+<circle cx="1130" cy="610" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="1142" y="614" font-size="12" fill="#222" text-anchor="start" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >5  3.3 V</text>
+<circle cx="1130" cy="650" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="1142" y="654" font-size="12" fill="#222" text-anchor="start" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >1  DATA</text>
+<circle cx="1130" cy="690" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="1142" y="694" font-size="12" fill="#222" text-anchor="start" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >2  CMD</text>
+<circle cx="1130" cy="730" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="1142" y="734" font-size="12" fill="#222" text-anchor="start" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >6  ATT</text>
+<circle cx="1130" cy="770" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="1142" y="774" font-size="12" fill="#222" text-anchor="start" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >7  CLK</text>
+<circle cx="1130" cy="830" r="5" fill="#d4af37" stroke="#7a5c00" stroke-width="1"/>
+<text x="1142" y="834" font-size="12" fill="#222" text-anchor="start" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >4  GND</text>
+<text x="1142" y="870" font-size="11" fill="#777" text-anchor="start" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >PS2 contacts 3 (vibration motor) and 8 are not connected</text>
+<text x="40" y="952" font-size="11" fill="#666" text-anchor="start" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Colors indicate function, not wire color. Component drawings are schematic.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjNmYzZDUyYi1lYzFjLTQ4OTctYmI2Ni0xNTg4MThiMDdkZGIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNaE99rEvfVMAv4QY1vbLuYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmYWIwNTQ2Ni1lZTQzLTQyOTYtODA1ZC02MDIwMDBhMmQ1MWFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo6Nwf4yRsWnTa6Oow169vXgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggN7AecmfRvc5lsTemapFwa0+9rwDLF8s+GRrjBxwGn4mkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLo67HOvfRf+fn/umYAgW7MAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHyNzGRrN0ruLr5gJfG3jSEIa3zRKqJ32EjVVcZujGUXZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUkSZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmM2ZjNkNTJiLWVjMWMtNDg5Ny1iYjY2LTE1ODgxOGIwN2RkYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjU4NTE0OWQ0LWVmNzktNDA0My05NmQ0LTdhZTg2ZTRmYjg2MXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA3sB5yZ9G9zmWxN6ZqkXBrT72vAMsXyz4ZGuMHHAafiaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggxji9Pql7OSIBM1T0PTgCeYiidRJIdFPa+YrFhcc0rtGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggSrprMmzXQQwdzWAiW/i4FzjoVSVV5fuelYOGPdV/LNN0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQLVLH95HZdcFmUnZTWfdTvUk8iAsz/EYIMLxHcFBctCosd3eaSS34PoOojSj5ca0pQE0zt7Vt+ZyqQFt7Sn/e3o=</c2pa:manifest></metadata></svg>
