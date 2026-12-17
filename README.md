@@ -93,7 +93,11 @@ A ready-to-flash `dual_mode_guitar.uf2` is available on the [Releases page](http
 
 > **Note:** the firmware is built for the **Raspberry Pi Pico 2 (RP2350)** only. It does not run on the original Pico (RP2040) or the Pico W.
 
-To flash it, hold BOOTSEL while connecting the Pico to USB, then copy the `.uf2` file to the `RP2350` drive.
+To flash it:
+
+1. Set the slide switch (DPDT) to the **USB** position.
+2. Hold the extra BOOTSEL button (reachable inside the battery compartment) and plug in the **USB cable** at the XLR jack.
+3. Copy the `.uf2` file to the `RP2350` drive that appears.
 
 ### Build
 
@@ -131,7 +135,11 @@ cmake --build .
 
 On Linux or macOS, skip step 1 and use the normal shell with the Arm toolchain on the `PATH`.
 
-**Flash:** hold BOOTSEL while connecting the Pico to USB, then copy `build/dual_mode_guitar.uf2` to the `RP2350` drive.
+**Flash:**
+
+1. Set the slide switch (DPDT) to the **USB** position.
+2. Hold the extra BOOTSEL button (reachable inside the battery compartment) and plug in the **USB cable** at the XLR jack.
+3. Copy `build/dual_mode_guitar.uf2` to the `RP2350` drive that appears.
 
 ### Using it on a PS2
 
