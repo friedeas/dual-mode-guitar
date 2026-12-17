@@ -87,6 +87,14 @@ Both cables use the same XLR plug on the guitar side.
 - **PS2 mode:** the Pico answers PS2 pad commands (0x40 to 0x4F) with a Guitar Hero guitar report. Digital mode (ID 0x41), analog mode (ID 0x73) and configuration mode (ID 0xF3) are supported. Strum is also sent as an analog value, and D-pad Left is held permanently so that games and OPL identify the device as a guitar.
 - **Debug log:** set `#define PS2_DEBUG_LOG 1` in `main.cpp` to log the PS2 traffic on UART0 (GP0, 115200 baud, 8N1). Use a 3.3 V USB-UART adapter and connect only GP0 and GND.
 
+### Download
+
+A ready-to-flash `dual_mode_guitar.uf2` is available on the [Releases page](https://github.com/friedeas/dual-mode-guitar/releases).
+
+> **Note:** the firmware is built for the **Raspberry Pi Pico 2 (RP2350)** only. It does not run on the original Pico (RP2040) or the Pico W.
+
+To flash it, hold BOOTSEL while connecting the Pico to USB, then copy the `.uf2` file to the `RP2350` drive.
+
 ### Build
 
 **Prerequisites** (Windows setup used during development; versions may differ):
